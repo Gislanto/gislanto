@@ -45,13 +45,3 @@
 
 <br/>
 
-```mermaid
-sequenceDiagram
-    participant Client
-    participant API as Python/C# API
-    participant DB as PostgreSQL
-    Client->>API: POST /v1/auth (JSON)
-    API->>DB: Query User Credentials
-    DB-->>API: Hash + Salt
-    API-->>Client: 200 OK (JWT Token)
-```

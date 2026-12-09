@@ -1,47 +1,5 @@
 ## Hi there 👋
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <h2>
-      Gislene Super Bom em Tudo, Venha ver e gostar;
-    </h2>
-  </a>
-</div>
-
-<!--
-**Gislanto/gislanto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Olá,%20eu%20sou%20a%20Gislene!&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Engenharia%20Informática%20|%20C%20•%20Python%20•%20DevOps%20•%20Back-end&descAlignY=58&descSize=18" width="100%" />
-</div>
-
-
-
-<img align="right" alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-### Sobre mim
-- 🔭 Atualmente a estudar **Engenharia Informática** e a construir projetos em **C** e **Python**.
-- 🎮 A desenvolver conceitos de jogos e simulações espaciais.
-- ⚡ Foco em algoritmos, estruturas de dados e arquitetura de sistemas.
-
-<br clear="right"/>
-
-
-
-
-
 <!-- BANNER MINIMALISTA COM ONDAS SUTIS (ESTILO VERCEL / LINEAR) -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:38BDF8&height=180&section=header&text=Back-End%20Engineering&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Systems%20Architecture%20•%20APIs%20•%20Low-Level%20Performance&descAlignY=60&descSize=16" width="100%" />

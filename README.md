@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi Giiler's 👋
 
 <!-- BANNER MINIMALISTA COM ONDAS SUTIS (ESTILO VERCEL / LINEAR) -->
 <div align="center">
@@ -22,7 +22,7 @@
       <p>Foco no desenvolvimento de sistemas robustos, gestão eficiente de memória e arquiteturas orientadas a desempenho.</p>
       <ul>
         <li><b>Systems & Low-Level:</b> Estruturas de dados, algoritmos e gestão de memória em <code>C</code>.</li>
-        <li><b>Back-End & APIs:</b> Automação, serviços escaláveis e integração de dados em <code>Python</code> e <code>C#</code>.</li>
+        <li><b>Back-End & APIs:</b> Automação, serviços escaláveis e integração de dados em <code>Python</code>.</li>
         <li><b>Infra & Tooling:</b> Ambientes Unix/Linux, containers, Git e automação de workflows.</li>
       </ul>
     </td>

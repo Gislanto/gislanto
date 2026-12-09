@@ -23,11 +23,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TEU-USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Olá,%20eu%20sou%20a%20Gislene!&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Engenharia%20Informática%20|%20C%20•%20Python%20•%20GameDev&descAlignY=58&descSize=18" width="100%" />
 </div>
+
 
 
 <img align="right" alt="Coding Animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />

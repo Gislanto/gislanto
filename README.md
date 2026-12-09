@@ -45,22 +45,6 @@
 
 <br/>
 
-<!-- TELEMETRIA & MÉTRICAS DO REPOSITÓRIO (GRID SIMÉTRICO UI/UX) -->
-<div align="center">
-  <h3>📊 System Telemetry</h3>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TEU-USERNAME&show_icons=true&theme=github_dark&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEU-USERNAME&layout=compact&theme=github_dark&bg_color=0D1117&border_color=1E293B&title_color=38BDF8&text_color=94A3B8" />
-</div>
-
-<br/>
-
-<!-- GRÁFICO DE ATIVIDADE CONTÍNUA -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TEU-USERNAME&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="100%" />
-</div>
-
-
-
 ```mermaid
 sequenceDiagram
     participant Client

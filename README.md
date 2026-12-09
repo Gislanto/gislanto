@@ -2,7 +2,9 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+Informática;Desenvolvedora+C%2C+Python+e+C%23;Explorando+Algoritmos+e+Simulações+3D;Sempre+a+aprender+algo+novo!" alt="Typing SVG" />
+    <h2>
+      Gislene Super Bom em Tudo, Venha ver e gostar;
+    </h2>
   </a>
 </div>
 

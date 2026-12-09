@@ -39,7 +39,7 @@
 <div align="center">
   <h3>🛠️ Core Stack & Infrastructure</h3>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,python,cs,linux,bash,git,github,docker,postgres,vscode&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=c,python,linux,bash,git,github,docker,postgres,vscode&theme=dark" />
   </a>
 </div>
 
